@@ -13,19 +13,19 @@ class LinearCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/rubyists/linear-cli/releases/download/v#{version}/lc_macos_aarch64.tar.gz"
-      sha256 "19f16b55a7efcfba81372a98b08c593de247a0c80446bea1e51751954833948a"
+      sha256 "c3e66f274c872e2ae8e1b89e978a1546595eea5f07b68884718f97c8667260e5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/rubyists/linear-cli/releases/download/v#{version}/lc_linux_x86_64.tar.gz"
-      sha256 "01a758370b4edf367720436d409845ea585b5a94a843f44526ef6e68aae6a6d8"
+      sha256 "531b26fd234acf8dd9f6f8fe9b4d1327514732ec52584b254bf691d42776c267"
     end
 
     on_arm do
       url "https://github.com/rubyists/linear-cli/releases/download/v#{version}/lc_linux_aarch64.tar.gz"
-      sha256 "8d4e48ed38a9e59d37c1482b1853bf3deb2cb9ceed093b4b3781c61c386fc3b5"
+      sha256 "98544a780960d81cba472d0dc88c4e54b3b0ed8c36ffe7033f57533aace47380"
     end
   end
 
